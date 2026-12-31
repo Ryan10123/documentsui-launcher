@@ -18,4 +18,11 @@ Download `documentsui-launcher.apk` from this repository and install it, then ad
 
 `documentsui-launcher-root.apk` is a separate version that tries to open DocumentsUI at internal storage root instead of Downloads. It installs alongside the normal version as **Files Root**.
 
+## Versions
+
+- `documentsui-launcher.apk` — **Files**: DocumentsUI default location, duplicate windows allowed.
+- `documentsui-launcher-single.apk` — **Files Single**: DocumentsUI default location, duplicate windows prevented.
+- `documentsui-launcher-root.apk` — **Files Root**: internal storage root, duplicate windows allowed.
+- `documentsui-launcher-root-single.apk` — **Files Root Single**: internal storage root, duplicate windows prevented.
+
 Vibecoded with AI assistance, directed and tested by Ryan10123.
