@@ -13,3 +13,5 @@ The launcher icon resources were extracted from Google's DocumentsUI (`com.googl
 ## Install
 
 Download `documentsui-launcher.apk` from this repository and install it, then add **Files** to your home screen.
+
+Vibecoded with AI assistance, directed and tested by Ryan10123.
