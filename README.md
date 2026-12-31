@@ -24,5 +24,6 @@ Download `documentsui-launcher.apk` from this repository and install it, then ad
 - `documentsui-launcher-single.apk` — **Files Single**: DocumentsUI default location, duplicate windows prevented.
 - `documentsui-launcher-root.apk` — **Files Root**: internal storage root, duplicate windows allowed.
 - `documentsui-launcher-root-single.apk` — **Files Root Single**: internal storage root, duplicate windows prevented.
+- `documentsui-launcher-config.apk` — **Files Config**: configurable root/default location and duplicate/single window behavior. Long-press icon and choose Settings, or use Android app settings.
 
 Vibecoded with AI assistance, directed and tested by Ryan10123.
